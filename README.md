@@ -1,3 +1,40 @@
+# 👋 Hola Damian Ducret
+
+Estudiante de **4to año de Ingeniería en Sistemas de Información** en la UTN FRCU. Me especializo en el desarrollo de soluciones tecnológicas orientadas a la transformación de datos en resultados accionables, combinando rigor técnico con una comunicación clara y efectiva.
+
+---
+
+### 🛠️ Tecnologías y Habilidades
+
+* **Lenguajes:** Pascal (Avanzado), Python (Intermedio/Avanzado), Java, C# y SQL.
+* **Bases de Datos:** MySQL, SQLite, MariaDB y SQL Server.
+* **Herramientas:** Git, GitHub, Docker (Inicial) y manejo fluido de entornos Linux CLI.
+* **Sistemas Operativos:** Usuario avanzado de **Arch Linux**, con experiencia en la configuración de entornos Wayland como Hyprland y Qtile.
+* **Soft Skills:** Comunicación técnica, trabajo colaborativo, resiliencia y pensamiento analítico.
+
+---
+
+### 🚀 Proyectos Destacados
+
+* [📂 WayFinder - Gestión Turística](https://github.com/Equipo-de-desarrollo-LSD/App)
+* [📂 Proyecto-Catastro](https://github.com/DucretDamian/Proyecto-Catastro)
+* [📂 Intérprete de Lenguaje Propio](https://github.com/DucretDamian/Bilingue-Interprete)
+
+---
+
+### 👨‍💻 Sobre mí
+📚 Estudiante de Ingeniería en Sistemas de Información. 
+🔎 Me interesa el desarrollo de software, novelas de terror y policiales, seguidor de Arctic Monkeys y estoy comprometido con un estilo de vida activo a través del entrenamiento físico.
+
+---
+
+### 📫 Contacto
+
+* [**LinkedIn**](https://linkedin.com/in/damian-ducret)
+* [**GitHub**](https://github.com/DucretDamian)
+* **Ubicación:** Concepción del Uruguay, Entre Ríos, Argentina
+* **Idiomas:** Inglés (Nivel B1/B1+)
+<!--
 # 👋 Hola soy Damian Ducret
 
 📚 Estudiante de Ingeniería en Sistemas de Información.  
@@ -12,7 +49,9 @@
 -  · Java
 -  
 -->
-- **Herramientas:** Git & GitHub · Linux · VirtualBox
+<!--- **Herramientas:** Git & GitHub · Linux · VirtualBox
+
+- -->
 <!--
 -  · Docker
 
